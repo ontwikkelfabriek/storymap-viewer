@@ -141,3 +141,8 @@ The footer has 6 more links labelled "URL" with an empty address.
 - Two items the site refers to (d2f2a78cecc9439a9b803c0a20f0057e, 66bd3a9e94874d5bb51a8d2580211bc1) could not be read, not even logged in, and one (46bca2cf7f4b4ad598d6aca2dc404bff) no longer exists.
 
 `page-draft-after-change.json` is the draft saved after switching the 2 Storymaps links to GitHub Pages.
+
+## Changes made on 11 Dec 2026 (published)
+
+- Storymaps page: the 2 viewer links now go to `https://ontwikkelfabriek.github.io/storymap-viewer/...` (urban-rural-gradient, landscapes-in-global-perspective).
+- Mobiliteitssysteem page: iframe changed from the Replit root to `https://ontwikkelfabriek.github.io/storymap-viewer/`. This page is not part of the Waddenland 2 site; it opens and edits only via the RUG geoportal: https://rug.hub.arcgis.com/pages/8a57cb059bbf40d8951fda30dfbcca33/edit
