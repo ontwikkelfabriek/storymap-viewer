@@ -17,11 +17,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "From Polders to Ports: The Urban-Rural Gradient of the Wadden Sea",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&header=false&tag=A",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&header=false&tag=A",
         },
         {
           label: "Where the City Meets the Sea: A Journey Across Wadden Landscapes",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9?tag=B",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af?tag=B",
         },
         {
           label: "Tidal Transitions: Mapping Nature in the Wadden Sea’s Built Environment",
@@ -29,7 +29,7 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
         },
         {
           label: "Echoes of the Coast: Comparing Rural and Urban Wadden Sea Environments",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db",
         },
       ],
     },
@@ -41,11 +41,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "From Polders to Ports: The Urban-Rural Gradient of the Wadden Sea",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?tag=E",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?tag=E",
         },
         {
           label: "Where the City Meets the Sea: A Journey Across Wadden Landscapes",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9?tag=F",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af?tag=F",
         },
         {
           label: "Tidal Transitions: Mapping Nature in the Wadden Sea’s Built Environment",
@@ -59,11 +59,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Polders, Ports, and Protection: Mapping Human Footprints on the Wadden Coast",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&tag=A",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&tag=A",
         },
         {
           label: "The Reclaimed Horizon: Comparing Rural Marshes and Urbanized Estuaries",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af",
         },
       ],
     },
@@ -73,11 +73,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Beyond the Border: Managing the Wadden Sea as a Transnational World Heritage",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&tag=I",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&tag=I",
         },
         {
           label: "Buffer Zones and Boundaries: Navigating Protection Along the Urban-Rural Fringe",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9?tag=J",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af?tag=J",
         },
         {
           label: "The Multi-Layered Coast: Comparing Ramsar, Natura 2000, and National Park Status",
@@ -91,7 +91,7 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Pulse of the Mudflats: Tracking Biodiversity Quality from Port to Pasture",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&tag=M",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&tag=M",
         },
       ],
     },
@@ -137,11 +137,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Vuurtorens geschiedenis per eiland",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow",
         },
         {
           label: "Ontwerpen van vuurtorens in de 18de eeuw",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&foo=bar",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&foo=bar",
         },
       ],
     },
@@ -153,11 +153,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Wadlopen met schoenen",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow",
         },
         {
           label: "Wadlopen op blote voeten",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&foo=bar",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&foo=bar",
         },
       ],
     },
@@ -169,11 +169,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Het mobiliteitssysteem in de Wadden 'loopt vast' 1/2",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow",
         },
         {
           label: "Het mobiliteitssysteem in de Wadden 'loopt vast' 2/2",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/9347d1c4d9a149388d5506498363f0b0?header&play=true&speed=slow&foo=bar",
+          url: "https://storymaps.arcgis.com/stories/2d8c79e773a54db9ad014895e74113db?header&play=true&speed=slow&foo=bar",
         },
       ],
     },
@@ -185,11 +185,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Grasduinen op schier",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af",
         },
         {
           label: "Grasduinen op texel",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9?foo=bar",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af?foo=bar",
         },
       ],
     },
@@ -201,11 +201,11 @@ export const MENU_CONFIGS: Record<string, MenuSection[]> = {
       items: [
         {
           label: "Dredging Holwert",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af",
         },
         {
           label: "Dredging Sauwerd",
-          url: "https://geo.rug.nl/portal/apps/storymaps/stories/cb611b3499a44202bc8ef85ddd0820f9?foo=bar",
+          url: "https://storymaps.arcgis.com/stories/01210c057f034d888e60e19071b848af?foo=bar",
         },
       ],
     },
