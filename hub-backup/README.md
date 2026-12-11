@@ -97,3 +97,47 @@ Edit layout to customize this section and configure page elements.&nbsp;[Learn m
         [URL]()
         [URL]()
 
+
+## Every link on the Storymaps page (published version, 11 Dec 2026)
+
+| Card | Link text | Link |
+|---|---|---|
+| Left menu | The urban-rural gradient | https://iframe-asset-manager--mlvandendobbels.replit.app/urban-rural-gradient |
+| Left menu | Biodiversity quality | `#` (placeholder, no story yet) |
+| Left menu | Land use & land cover | `#` (placeholder, no story yet) |
+| Left menu | Protected areas & designations | https://iframe-asset-manager--mlvandendobbels.replit.app/landscapes-in-global-perspective |
+| Left menu | Immersive start | `#` (placeholder, no story yet) |
+| Left menu | Geographic setting & boundaries | `#` (placeholder, no story yet) |
+| Left menu | Landscape types & character | `#` (placeholder, no story yet) |
+| Left menu | Climate & physical conditions | `#` (placeholder, no story yet) |
+| Left menu | Designations at a glance | `#` (placeholder, no story yet) |
+| Left menu | Habitats & ecosystem types | `#` (placeholder, no story yet) |
+| Left menu | Key species groups | `#` (placeholder, no story yet) |
+| Left menu | Ecological processes & dynamics | `#` (placeholder, no story yet) |
+| Left menu | Ecological quality & trends | `#` (placeholder, no story yet) |
+| Left menu | Population & demographics | `#` (placeholder, no story yet) |
+| Left menu | Economic structure & employment | `#` (placeholder, no story yet) |
+| Left menu | Key economic sectors | `#` (placeholder, no story yet) |
+| Left menu | Well-being & quality of life | `#` (placeholder, no story yet) |
+| Right menu | Land-use change | `#` (placeholder, no story yet) |
+| Right menu | Climate change impacts | `#` (placeholder, no story yet) |
+| Right menu | Emerging pressures | `#` (placeholder, no story yet) |
+| Right menu | Resource use & extraction | `#` (placeholder, no story yet) |
+| Right menu | Landscape appreciation | `#` (placeholder, no story yet) |
+| Right menu | Place attachment & identity | `#` (placeholder, no story yet) |
+| Right menu | Recreation & tourism experience | `#` (placeholder, no story yet) |
+| Right menu | Cultural & heritage values | `#` (placeholder, no story yet) |
+| Right menu | Protected area designations | `#` (placeholder, no story yet) |
+| Right menu | Governance actors & structure | `#` (placeholder, no story yet) |
+| Right menu | Policy & planning instruments | `#` (placeholder, no story yet) |
+| Right menu | Participation & decision-making | `#` (placeholder, no story yet) |
+
+The footer has 6 more links labelled "URL" with an empty address.
+
+## Other pages that use the viewer
+
+- **Mobiliteitssysteem** (item 8a57cb059bbf40d8951fda30dfbcca33, slug `mobiliteitssysteem`): an iframe card with `https://iframe-asset-manager--mlvandendobbels.replit.app/` (the root, so the default menu). Backup: `mobiliteitssysteem-page-data.json`.
+- The site item (Waddenland 2, e1821749debe49e284316e5dbc497f0f) has no viewer links. Backup: `site-waddenland-2-data.json`.
+- Two items the site refers to (d2f2a78cecc9439a9b803c0a20f0057e, 66bd3a9e94874d5bb51a8d2580211bc1) could not be read, not even logged in, and one (46bca2cf7f4b4ad598d6aca2dc404bff) no longer exists.
+
+`page-draft-after-change.json` is the draft saved after switching the 2 Storymaps links to GitHub Pages.
